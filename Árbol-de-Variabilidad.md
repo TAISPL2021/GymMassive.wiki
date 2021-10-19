@@ -1,0 +1,1 @@
+![Diagrama de Variabilidad](https://drive.google.com/uc?export=view&id=1Tg1lZsbeAXptQscC9pZ1ffeWP1uqfVLi)
